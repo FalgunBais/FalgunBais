@@ -61,14 +61,6 @@
 <img src="https://streak-stats.demolab.com/?user=FalgunBais&theme=tokyonight&hide_border=true" width="80%">
 </div>
 
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=FalgunBais&theme=github-dark&hide_border=true&area=true&custom_title=Falgun's%20Contribution%20Graph" width="95%"/>
-
-</div>
-
 ## 🌐 Socials
 
 <div align="center">
